@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://b7xx51aw10gku"]
+
+[sub_resource type="TileSet" id="TileSet_sgp6g"]
+
+[node name="Main" type="Node" unique_id=398839982]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=699609407]
+position = Vector2(210, 530)
+zoom = Vector2(2.75, 2.75)
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1429813491]
+tile_set = SubResource("TileSet_sgp6g")
